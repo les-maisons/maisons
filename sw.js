@@ -1,6 +1,6 @@
 // Garde l'appli ouvrable même avec une connexion faible.
 // Les réservations, elles, viennent toujours de la base en ligne.
-const CACHE='nos-maisons-a1eb238301';
+const CACHE='nos-maisons-9b1ed8003e';
 const FILES=['./','index.html','config.js','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)))});
 // Une nouvelle version attend ; elle prend la main quand la personne touche « Mettre à jour » sur le site.
